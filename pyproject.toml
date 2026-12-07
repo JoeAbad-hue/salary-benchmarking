@@ -1,0 +1,30 @@
+[project]
+name = "salary-benchmarking"
+version = "0.1.0"
+description = "Salary prediction, band design and pay-equity audit on a fictitious multinational HR dataset"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "pandas>=2.1", "scikit-learn>=1.4", "statsmodels>=0.14", "duckdb>=1.0",
+                "openpyxl>=3.1", "matplotlib>=3.8", "seaborn>=0.13"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = [
+    "E402",  # scripts add src/ to sys.path before importing
+    "E501",  # line length is handled by `ruff format`; what remains are long strings
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore:The 'generic' unit for NumPy timedelta is deprecated:DeprecationWarning"]

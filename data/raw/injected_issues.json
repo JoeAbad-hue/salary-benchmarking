@@ -1,0 +1,10 @@
+{
+  "rows_clean": 6800,
+  "monthly_entered": 40,
+  "extra_zero": 15,
+  "missing_education": 70,
+  "missing_years_experience": 35,
+  "missing_annual_salary_local": 20,
+  "missing_performance_rating": 50,
+  "duplicates": 60
+}

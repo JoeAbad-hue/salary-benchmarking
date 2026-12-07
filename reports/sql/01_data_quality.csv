@@ -1,0 +1,12 @@
+check_name,value
+rows,6860
+duplicate rows,60
+distinct job titles,1136
+distinct country spellings,18
+distinct education values,15
+missing salary,20
+missing years_experience,36
+missing education,72
+missing performance_rating,50
+salary < 20% of dept median (likely monthly),39
+salary > 5x dept median (likely extra zero),15

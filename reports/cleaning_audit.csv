@@ -1,0 +1,8 @@
+step,rows_before,rows_after,values_changed,note
+drop exact duplicates,6860,6800,0,the same record exported twice
+standardise text fields,6800,6800,0,country spellings mapped to 7 names (0 unmapped); education to 4 levels + Unknown
+derive level from job title,6800,6800,0,1136 distinct titles mapped to 5 levels
+drop rows with no salary,6800,6780,0,the target can't be imputed
+fix salary entry errors,6780,6780,55,"40 monthly figures x12, 15 extra zeros /10 (peer median; groups under 5 fall back to country and level)"
+drop unexplained outliers,6780,6780,0,salary below 40% or above 250% of peer median after fixes
+impute missing values,6780,6780,85,"35 years of experience (level median), 50 ratings set to 3 and flagged"
